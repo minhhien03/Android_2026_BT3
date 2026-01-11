@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="THÔNG TIN ĐĂNG KÝ NHẬP HỌC"
+        android:textColor="#FFA500"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="20dp" />
+
+    <!-- TableLayout -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1">
+
+        <!-- MSSV -->
+        <TableRow>
+            <TextView android:text="MSSV" />
+            <EditText
+                android:id="@+id/edtMSSV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number" />
+        </TableRow>
+
+        <!-- Họ tên -->
+        <TableRow>
+            <TextView android:text="Họ tên" />
+            <EditText
+                android:id="@+id/edtHoTen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </TableRow>
+
+        <!-- Ngày sinh -->
+        <TableRow>
+            <TextView android:text="Ngày sinh" />
+            <EditText
+                android:id="@+id/edtNgaySinh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="dd/mm/yyyy" />
+        </TableRow>
+
+        <!-- Điện thoại -->
+        <TableRow>
+            <TextView android:text="Điện thoại" />
+            <EditText
+                android:id="@+id/edtDienThoai"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="phone" />
+        </TableRow>
+
+        <!-- Email -->
+        <TableRow>
+            <TextView android:text="Email" />
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress" />
+        </TableRow>
+
+        <!-- Địa chỉ -->
+        <TableRow>
+            <TextView android:text="Địa chỉ" />
+            <EditText
+                android:id="@+id/edtDiaChi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </TableRow>
+
+        <!-- Nút Đăng ký và Thoát -->
+        <TableRow android:gravity="center">
+            <Button
+                android:id="@+id/btnDangKy"
+                android:text="Đăng ký"
+                android:layout_marginRight="20dp"
+                android:backgroundTint="#7B1FA2"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnThoat"
+                android:text="Thoát"
+                android:backgroundTint="#7B1FA2"
+                android:textColor="#FFFFFF" />
+        </TableRow>
+
+    </TableLayout>
+</LinearLayout>
